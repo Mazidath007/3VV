@@ -1,0 +1,3 @@
+Gabarit de page service à dupliquer pour VGP, VMS et VRS.
+Remplacer le titre, la description et les questions par des informations validées par 3V Vérif.
+Ne pas publier de fréquence réglementaire, de référence juridique, de délai ou de promesse de conformité sans validation métier.
